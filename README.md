@@ -19,7 +19,7 @@ Emotion prediction (valence, arousal) on parliamentary speeches in several langu
 **0.74 CCC on arousal (4th on the live leaderboard; the leader at 0.78).**
 `PyTorch` `Transformers from scratch` `evaluation`
 
-### [Overnight prospecting engine](https://github.com/NexxoSantu/prospecting-engine) · in production
+### Overnight prospecting engine · in production
 For HEC Junior Conseil's members: one sentence in the evening, a reviewed kit of personalised emails the next morning. A Python conductor with narrow model roles (writer, judge, separate verifier), a 180-day contact rule checked before any contact data is bought, and fallback to neighbouring niches without asking.
 **Kits of 600 to 1,000 emails per member; a 407-email wave with zero failures; 700+ tests.**
 `Python` `SQLite` `Claude` `agents`
